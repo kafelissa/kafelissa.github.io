@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F3DBE3">
+<title>Under Construction — kwafeLt</title>
+
+<style>
+:root {
+  --plum: #3D3036;
+  --wine: #552C3D;
+  --berry: #773950;
+  --raspberry: #C44C8B;
+  --rose: #D8A9B8;
+  --blush: #F3DBE3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--blush);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--plum);
+  background: var(--blush);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 6%;
+  border-bottom: 1px solid var(--rose);
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: var(--raspberry);
+}
+
+.header-note {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--berry);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: min(100% - 12%, 900px);
+  margin: auto;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  color: var(--berry);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--raspberry);
+}
+
+h1 {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(54px, 10vw, 112px);
+  line-height: .92;
+  letter-spacing: -7px;
+  font-weight: 700;
+}
+
+h1 span {
+  display: block;
+  color: var(--raspberry);
+}
+
+.description {
+  max-width: 420px;
+  margin-top: 38px;
+  color: var(--berry);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--wine);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--raspberry);
+}
+
+.index {
+  color: var(--berry);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  height: 8px;
+  margin-top: 90px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.palette span:nth-child(1) { background: var(--plum); }
+.palette span:nth-child(2) { background: var(--wine); }
+.palette span:nth-child(3) { background: var(--berry); }
+.palette span:nth-child(4) { background: var(--raspberry); }
+.palette span:nth-child(5) { background: var(--rose); }
+.palette span:nth-child(6) { background: var(--blush); }
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 6%;
+  border-top: 1px solid var(--rose);
+  color: var(--berry);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+footer strong {
+  color: var(--wine);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 24px 6%;
+  }
+
+  main {
+    padding: 75px 0;
+  }
+
+  h1 {
+    letter-spacing: -4px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .palette {
+    margin-top: 65px;
+  }
+
+  footer {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="brand" href="#">kwafe<span>Lt</span></a>
+  <div class="header-note">Independent Web Project</div>
+</header>
+
+<main>
+  <div class="eyebrow">A little work in progress</div>
+
+  <h1>
+    Under
+    <span>construction.</span>
+  </h1>
+
+  <p class="description">
+    Something is taking shape, quietly and
+    deliberately. This little corner of the
+    internet is being put together.
+    <br><br>
+    Until then, thank you for stopping by.
+  </p>
+
+  <div class="details">
+    <div class="status">Currently developing</div>
+    <div class="index">NO. 001 — EST. 2026</div>
+  </div>
+
+  <div class="palette" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</main>
+
+<footer>
+  <div>© 2026 <strong>kwafeLt</strong></div>
+  <div>An independent website, lovingly developed and curated by kwafeLt.</div>
+</footer>
+
+</body>
+</html>
